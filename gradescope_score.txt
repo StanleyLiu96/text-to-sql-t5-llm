@@ -1,0 +1,11 @@
+NL 2 SQL Results (45/50)
+Final Score: 45.0
+LLM SQL EM: 0.0
+LLM Record EM: 0.2384
+LLM Record F1: 0.3402
+T5 FT SQL EM: 0.0
+T5 FT Record EM: 0.6713
+T5 FT Record F1: 0.6859
+T5 SCR SQL EM: 0.0
+T5 SCR Record EM: 0.0509
+T5 SCR Record F1: 0.0509
